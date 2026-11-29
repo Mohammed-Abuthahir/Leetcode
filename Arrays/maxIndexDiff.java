@@ -23,7 +23,7 @@ class maxIndexDiff{
             }
             else i++;
         }
-        return ans;
+        return ans; 
     }
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
